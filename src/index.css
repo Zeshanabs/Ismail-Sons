@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette — Ismail Sons Builders (green-led, restrained gold accent)
+     Deep green #086B35 · Supporting green #16A34A · Gold #D9A928
+     Charcoal #26332B · White #FFFFFF · Light grey #E8ECE8 */
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+
+  /* Green — brand-700 is Deep green, brand-500 is Supporting green */
+  --color-brand-50: #edf7f0;
+  --color-brand-100: #d4eedc;
+  --color-brand-200: #a8dcb8;
+  --color-brand-300: #6fc48c;
+  --color-brand-400: #3bb065;
+  --color-brand-500: #16a34a;
+  --color-brand-600: #0e8840;
+  --color-brand-700: #086b35;
+  --color-brand-800: #07592c;
+  --color-brand-900: #064824;
+  --color-brand-950: #032a15;
+
+  /* Neutrals with a green tint — ink-100 is Light grey, ink-900 is Charcoal */
+  --color-ink-50: #f4f6f4;
+  --color-ink-100: #e8ece8;
+  --color-ink-200: #d5dcd6;
+  --color-ink-300: #b4bfb7;
+  --color-ink-400: #87958b;
+  --color-ink-500: #627066;
+  --color-ink-600: #4b5850;
+  --color-ink-700: #3a473f;
+  --color-ink-800: #2e3b33;
+  --color-ink-900: #26332b;
+  --color-ink-950: #161e19;
+
+  /* Gold accent — gold-500 is the brand Gold */
+  --color-gold-50: #fcf8ec;
+  --color-gold-100: #f7edcb;
+  --color-gold-200: #efda95;
+  --color-gold-300: #e6c45e;
+  --color-gold-400: #dfb53f;
+  --color-gold-500: #d9a928;
+  --color-gold-600: #b78a1b;
+  --color-gold-700: #8f6b16;
+  --color-gold-800: #6e5214;
+  --color-gold-900: #574113;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-sans text-ink-700 antialiased; }
+  h1, h2, h3, h4 { @apply font-heading text-ink-900; }
+}
+
+@utility container-x {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:opacity-60;
+}
+@utility btn-gold {
+  @apply bg-gold-500 text-ink-900 hover:bg-gold-400 shadow-sm;
+}
+@utility btn-green {
+  @apply bg-brand-700 text-white hover:bg-brand-800 shadow-sm;
+}
+@utility btn-navy {
+  @apply bg-brand-700 text-white hover:bg-brand-800;
+}
+@utility btn-outline {
+  @apply border border-ink-200 text-ink-900 hover:border-brand-700 hover:text-brand-700 bg-white;
+}
+@utility btn-whatsapp {
+  @apply bg-[#25D366] text-white hover:bg-[#1ebe5a];
+}
+@utility input {
+  @apply w-full rounded-lg border border-ink-200 bg-white px-3.5 py-2.5 text-sm text-ink-900 placeholder:text-ink-400 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100;
+}
+@utility eyebrow {
+  @apply text-xs font-semibold uppercase tracking-[0.2em] text-brand-600;
+}
+
+.line-clamp-2 { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+@keyframes fadeUp { from { opacity:0; transform: translateY(12px);} to {opacity:1; transform:none;} }
+.fade-up { animation: fadeUp .5s ease both; }
+
+/* ---- Home hero: animated Pakistani construction scene (components/HeroScene.jsx) ---- */
+.hero-scene { display: block; }
+.hero-scene .hx-floor { transition: transform 1s cubic-bezier(.2,.8,.2,1), opacity .6s ease; }
+.hero-scene .hx-cloud { animation: hxCloud 100s linear infinite; }
+.hero-scene .hx-birds { animation: hxBirds 38s linear infinite; }
+.hero-scene .hx-wing { transform-box: fill-box; transform-origin: center; animation: hxWing .6s ease-in-out infinite alternate; }
+.hero-scene .hx-star { animation: hxTwinkle 3.5s ease-in-out infinite; }
+.hero-scene .hx-sun { transform-box: fill-box; transform-origin: center; animation: hxSun 8s ease-in-out infinite; }
+.hero-scene .hx-win { opacity: .15; animation: hxWin 9s ease-in-out infinite; }
+.hero-scene .hx-room { animation: hxRoom 7s ease-in-out infinite; }
+.hero-scene .hx-jib { transform-box: view-box; transform-origin: 1070px 246px; animation: hxSway 10s ease-in-out infinite; }
+.hero-scene .hx-trolley { animation: hxTrolley 10s ease-in-out infinite; }
+.hero-scene .hx-cable { transform-box: fill-box; transform-origin: top; animation: hxCable 10s ease-in-out infinite; }
+.hero-scene .hx-load { animation: hxLoad 10s ease-in-out infinite; }
+.hero-scene .hx-beacon { animation: hxBlink 1.4s steps(1) infinite; }
+.hero-scene .hx-drum { animation: hxSpin 3s linear infinite; }
+.hero-scene .hx-walk { transform-box: fill-box; transform-origin: center; animation: hxWalk 10s linear infinite; }
+.hero-scene .hx-bob { animation: hxBob .5s ease-in-out infinite alternate; }
+.hero-scene .hx-leg-a, .hero-scene .hx-leg-b { transform-box: fill-box; transform-origin: top; animation: hxLeg .5s ease-in-out infinite alternate; }
+.hero-scene .hx-leg-b { animation-direction: alternate-reverse; }
+.hero-scene .hx-arm { transform-box: fill-box; transform-origin: left; animation: hxArm .35s ease-in-out infinite alternate; }
+.hero-scene .hx-spark { animation: hxSpark .9s ease-out infinite; }
+.hero-scene .hx-flash { animation: hxFlash .45s steps(2) infinite; }
+.hero-scene .hx-truck { animation: hxTruck 26s linear infinite; }
+.hero-scene .hx-wheel { animation: hxSpin .6s linear infinite; }
+.hero-scene .hx-chain { animation: hxChain .5s ease-in-out infinite alternate; }
+.hero-scene .hx-dust circle { fill: #c9b48a; opacity: .35; animation: hxPuff 1.2s ease-out infinite; }
+.hero-scene .hx-dust circle:nth-child(2) { animation-delay: .4s; }
+.hero-scene .hx-dust circle:nth-child(3) { animation-delay: .8s; }
+.hero-scene .hx-headlight { animation: hxTwinkle 2s ease-in-out infinite; }
+.hero-scene .hx-mote { opacity: 0; animation: hxMote 7s ease-in-out infinite; }
+
+@keyframes hxCloud { from { transform: translateX(-320px) } to { transform: translateX(1700px) } }
+@keyframes hxBirds { from { transform: translate(-120px, 230px) } to { transform: translate(1700px, 140px) } }
+@keyframes hxWing { from { transform: scaleY(1) } to { transform: scaleY(.45) } }
+@keyframes hxTwinkle { 0%, 100% { opacity: .25 } 50% { opacity: 1 } }
+@keyframes hxSun { 0%, 100% { transform: scale(1); opacity: .8 } 50% { transform: scale(1.04); opacity: 1 } }
+@keyframes hxWin { 0%, 100% { opacity: .15 } 30%, 70% { opacity: .85 } }
+@keyframes hxRoom { 0%, 100% { fill: #0c1a12 } 35%, 75% { fill: #f2c25a } }
+@keyframes hxSway { 0%, 100% { transform: rotate(-.35deg) } 50% { transform: rotate(.35deg) } }
+@keyframes hxTrolley { 0%, 8% { transform: translateX(0) } 38%, 66% { transform: translateX(124px) } 92%, 100% { transform: translateX(0) } }
+@keyframes hxCable { 0%, 38% { transform: scaleY(.3) } 50%, 56% { transform: scaleY(.95) } 66%, 100% { transform: scaleY(.3) } }
+@keyframes hxLoad { 0%, 38% { transform: translateY(0) } 50%, 56% { transform: translateY(117px) } 66%, 100% { transform: translateY(0) } }
+@keyframes hxBlink { 0%, 100% { opacity: 1 } 50% { opacity: .15 } }
+@keyframes hxSpin { to { transform: rotate(360deg) } }
+@keyframes hxWalk { 0% { transform: translateX(0) scaleX(1) } 48% { transform: translateX(112px) scaleX(1) } 50% { transform: translateX(112px) scaleX(-1) } 98% { transform: translateX(0) scaleX(-1) } 100% { transform: translateX(0) scaleX(1) } }
+@keyframes hxBob { from { transform: translateY(0) } to { transform: translateY(-1.5px) } }
+@keyframes hxLeg { from { transform: rotate(-18deg) } to { transform: rotate(18deg) } }
+@keyframes hxArm { from { transform: rotate(-12deg) } to { transform: rotate(14deg) } }
+@keyframes hxSpark { 0% { transform: translate(0, 0); opacity: 1 } 100% { transform: translate(var(--dx, 0), 16px); opacity: 0 } }
+@keyframes hxFlash { 0% { opacity: .95 } 100% { opacity: .2 } }
+@keyframes hxTruck { from { transform: translateX(-260px) } to { transform: translateX(1700px) } }
+@keyframes hxChain { from { transform: translateX(0) } to { transform: translateX(1.5px) } }
+@keyframes hxPuff { 0% { transform: translate(0, 0) scale(.6); opacity: .4 } 100% { transform: translate(-24px, -10px) scale(1.4); opacity: 0 } }
+@keyframes hxMote { 0% { transform: translate(0, 0); opacity: 0 } 30% { opacity: .7 } 100% { transform: translate(30px, -60px); opacity: 0 } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-scene *, .hero-scene.is-static * { animation: none !important; transition: none !important; }
+  .hero-scene .hx-win { opacity: .6; }
+}
+
+/* ---- Project journey timeline (components/ProjectJourney.jsx) ---- */
+.pj-out .pj-text, .pj-out .pj-media { opacity: 0; transform: translateY(40px); }
+.pj-in .pj-text, .pj-in .pj-media { opacity: 1; transform: none; transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
+.pj-in .pj-media { transition-delay: .15s; }
+@media (min-width: 1024px) {
+  .pj-out .pj-text { transform: translateX(-40px); }
+  .pj-out .pj-media { transform: translateX(40px); }
+  .pj-out:nth-child(even) .pj-text { transform: translateX(40px); }
+  .pj-out:nth-child(even) .pj-media { transform: translateX(-40px); }
+}
+.pj-chips { scrollbar-width: none; }
+.pj-chips::-webkit-scrollbar { display: none; }
+.pj-kenburns { animation: pjKen 7s ease-out both; }
+@keyframes pjKen { from { transform: scale(1.12) translate(1.5%, 1%); } to { transform: scale(1) translate(0, 0); } }
+.pj-ping { animation: pjPing 1.4s ease-out 1 both; box-shadow: 0 0 0 0 rgb(217 169 40 / .7); }
+@keyframes pjPing { to { box-shadow: 0 0 0 16px rgb(217 169 40 / 0); } }
+.pj-shine { background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / .14) 50%, transparent 70%); background-size: 250% 100%; animation: pjShine 3.5s ease-in-out infinite; }
+@keyframes pjShine { from { background-position: 150% 0; } to { background-position: -100% 0; } }
+.pj-hero-slide { transition: opacity 1.6s ease; }
+.pj-hero-slide.on img { animation: pjKen 9s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .pj-out .pj-text, .pj-out .pj-media { opacity: 1; transform: none; }
+  .pj-kenburns, .pj-ping, .pj-shine, .pj-hero-slide.on img { animation: none; }
+}

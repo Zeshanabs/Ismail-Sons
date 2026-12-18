@@ -1,0 +1,234 @@
+{
+  "constructionServices": [
+    {
+      "slug": "house-construction",
+      "title": "House Construction",
+      "short": "Turnkey homes from 5 marla to 2 kanal — design, approvals, grey structure and finishing.",
+      "icon": "Home",
+      "hero": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=75",
+      "intro": "We build complete family homes on a turnkey basis: one contract, one team and one point of responsibility from the first drawing to the day you receive the keys. Every home is built to approved drawings with quality materials and regular site supervision by our engineers.",
+      "process": [
+        {
+          "t": "Site visit & consultation",
+          "d": "We visit your plot, understand your family needs and budget, and check society bylaws."
+        },
+        {
+          "t": "Design & approvals",
+          "d": "Architectural, structural and MEP drawings, 3D elevation and society/CDA/RDA map approval."
+        },
+        {
+          "t": "Detailed estimate (BOQ)",
+          "d": "Itemised bill of quantities with material brands and a payment schedule linked to stages."
+        },
+        {
+          "t": "Grey structure",
+          "d": "Excavation, foundation, columns, slabs, brickwork, plumbing & electrical conduits."
+        },
+        {
+          "t": "Finishing",
+          "d": "Plaster, flooring, woodwork, kitchens, bathrooms, paint, fixtures and electrical fittings."
+        },
+        {
+          "t": "Handover",
+          "d": "Final inspection, snag list closure, completion documents and warranty."
+        }
+      ],
+      "deliverables": [
+        "Architectural & structural drawings",
+        "3D front elevation",
+        "Map approval support",
+        "Itemised BOQ & schedule",
+        "Weekly progress photos & reports",
+        "Quality-tested steel, cement & concrete",
+        "Snag-free handover",
+        "1-year structural & workmanship warranty"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=75"
+      ],
+      "form": "quote"
+    },
+    {
+      "slug": "commercial-construction",
+      "title": "Commercial Construction",
+      "short": "Plazas, shops, offices and mixed-use buildings delivered on schedule.",
+      "icon": "Building2",
+      "hero": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=75",
+      "intro": "From single-shop buildings to multi-storey plazas and offices, we deliver commercial projects with tight schedules, strict quality control and compliance with building codes and authority requirements.",
+      "process": [
+        {
+          "t": "Feasibility & planning",
+          "d": "Plot study, permitted floors, rental/sale feasibility and project budget."
+        },
+        {
+          "t": "Design & approvals",
+          "d": "Architecture, structure, fire safety, lifts and MEP design with authority approvals."
+        },
+        {
+          "t": "Procurement",
+          "d": "Competitive sourcing of steel, cement, glazing, lifts and building services."
+        },
+        {
+          "t": "Construction",
+          "d": "Basement, frame structure, façade and services with daily site supervision."
+        },
+        {
+          "t": "Fit-out & finishing",
+          "d": "Shop fronts, office fit-outs, common areas and parking."
+        },
+        {
+          "t": "Commissioning & handover",
+          "d": "Testing of electrical, plumbing, fire and lift systems, then handover."
+        }
+      ],
+      "deliverables": [
+        "Feasibility report",
+        "Approved drawings",
+        "Project schedule (Gantt)",
+        "Material test reports",
+        "Monthly progress reports",
+        "Façade & fit-out works",
+        "Completion certificate support",
+        "As-built drawings"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=75"
+      ],
+      "form": "quote"
+    },
+    {
+      "slug": "grey-structure-construction",
+      "title": "Grey Structure Construction",
+      "short": "Strong, code-compliant structures — material + labour or labour-only contracts.",
+      "icon": "BrickWall",
+      "hero": "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?auto=format&fit=crop&w=1200&q=75",
+      "intro": "The grey structure is the skeleton of your building and the part you can never change later. We build it right: correct steel, proper curing, accurate levels and complete conduit work — with either material + labour or labour-only rates per square foot.",
+      "process": [
+        {
+          "t": "Layout & excavation",
+          "d": "Accurate layout as per drawings, excavation and soil compaction."
+        },
+        {
+          "t": "Foundation & DPC",
+          "d": "Footings/raft, plinth beams and damp-proof course with anti-termite treatment."
+        },
+        {
+          "t": "Columns, beams & slabs",
+          "d": "Steel fixing checked by engineer before each pour; ready-mix or site-mix concrete."
+        },
+        {
+          "t": "Brick masonry",
+          "d": "First-class bricks, proper mortar ratio and line/level checks."
+        },
+        {
+          "t": "Conduits & piping",
+          "d": "Electrical conduits, plumbing and sewerage lines embedded before plaster."
+        },
+        {
+          "t": "Curing & inspection",
+          "d": "Disciplined curing, cube tests and engineer sign-off at each stage."
+        }
+      ],
+      "deliverables": [
+        "Per-sq-ft rate (material + labour or labour only)",
+        "Steel & concrete as per structural drawings",
+        "Cube & slump test records",
+        "Stage-wise inspection checklist",
+        "Termite proofing",
+        "Electrical & plumbing conduits",
+        "Roof waterproofing",
+        "Photo log of each stage"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=75"
+      ],
+      "form": "quote"
+    },
+    {
+      "slug": "renovation-remodeling",
+      "title": "Renovation & Remodeling",
+      "short": "Kitchens, bathrooms, elevations, extra floors and complete home makeovers.",
+      "icon": "Hammer",
+      "hero": "https://images.unsplash.com/photo-1595846519845-68e298c2edd8?auto=format&fit=crop&w=1200&q=75",
+      "intro": "Give your existing home or office a new life. We handle everything from a single kitchen or bathroom to complete makeovers, new elevations, additional floors and structural repairs — with minimal disruption to your family.",
+      "process": [
+        {
+          "t": "Inspection",
+          "d": "Survey of the existing structure, dampness, wiring and plumbing condition."
+        },
+        {
+          "t": "Design options",
+          "d": "Layouts, material boards and 3D views so you see the result before work starts."
+        },
+        {
+          "t": "Fixed quotation",
+          "d": "Clear scope and price, with timeline and phase plan if you are living on site."
+        },
+        {
+          "t": "Demolition & repair",
+          "d": "Careful removal, structural repairs and waterproofing."
+        },
+        {
+          "t": "Remodeling",
+          "d": "New tiles, woodwork, kitchens, bathrooms, ceilings, lighting and paint."
+        },
+        {
+          "t": "Clean handover",
+          "d": "Debris removal, deep clean and walkthrough."
+        }
+      ],
+      "deliverables": [
+        "Before/after design proposal",
+        "Fixed-price quotation",
+        "Kitchen & bathroom remodeling",
+        "Front elevation upgrades",
+        "Additional floor construction",
+        "Seepage & waterproofing solutions",
+        "Electrical & plumbing upgrades",
+        "Debris removal & cleaning"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1595846519845-68e298c2edd8?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=75"
+      ],
+      "form": "quote"
+    },
+    {
+      "title": "Glass work",
+      "slug": "glass-work",
+      "short": "we can do the glass work as well",
+      "icon": "Building2",
+      "hero": "uploads/images-mxn9r7qp.jpg",
+      "intro": "the glass work that we do is amazing",
+      "process": [
+        {
+          "t": "",
+          "d": ""
+        }
+      ],
+      "deliverables": [],
+      "gallery": [],
+      "form": "quote",
+      "commissionNote": ""
+    }
+  ]
+}
