@@ -1,5 +1,6 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, HardHat, Calculator, Phone, Mail, MapPin } from 'lucide-react'
+import { ArrowRight, Calculator, Phone, Mail, MapPin } from 'lucide-react'
 import PropertyCard from '../components/PropertyCard'
 import QuoteForm from '../components/QuoteForm'
 import { ProjectCard, ServiceCard, TestimonialCard, ServiceAreas } from '../components/blocks'
@@ -14,7 +15,11 @@ import { SITE, whatsappLink } from '../data/site'
 import { useSeo } from '../lib/seo'
 import { trackEvent } from '../lib/analytics'
 
+// The three stages acted out by the animated hero, with roughly how long each one lasts.
+const STAGES = [['Grey structure', '6s'], ['Finishing', '6s'], ['Handover', '9s']]
+
 export default function Home() {
+  const [stage, setStage] = useState(0)
   useSeo({
     description: `${SITE.name}: construction company and real estate agency in Islamabad & Rawalpindi. House construction, grey structure, renovation, property buying, selling and marketing.`,
     image: PAGES.home.hero.image,
@@ -27,11 +32,13 @@ export default function Home() {
   return (
     <>
       {/* 1. HERO */}
-      <section className="relative isolate overflow-hidden bg-brand-800">
+      <section className={`relative isolate overflow-hidden bg-[#042419] ${H.hero.animated !== false ? 'hero-fit' : ''}`}>
         {H.hero.animated !== false ? (
           <>
-            <HeroScene className="absolute inset-0 -z-10 h-full w-full" />
-            <div className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-950/90 via-brand-950/50 to-transparent max-lg:from-brand-950/90 max-lg:via-brand-950/75 max-lg:to-brand-950/40" />
+            <HeroScene onStage={setStage} className="absolute inset-x-0 bottom-0 -z-10 h-72 w-full sm:h-96 xl:h-full" />
+            {/* keeps the text readable without dulling the scene */}
+            <div className="absolute inset-0 -z-10 hidden bg-gradient-to-r from-[#042419]/90 from-20% via-[#042419]/60 via-45% to-transparent to-65% xl:block [mask-image:linear-gradient(to_bottom,black_65%,transparent_88%)]" />
+            <div className="absolute inset-x-0 bottom-52 -z-10 h-24 bg-gradient-to-b from-[#042419] from-25% to-transparent sm:bottom-76 xl:hidden" />
           </>
         ) : (
           <>
@@ -39,21 +46,28 @@ export default function Home() {
             <div className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-950/95 via-brand-950/75 to-brand-900/40" />
           </>
         )}
-        <div className="container-x py-24 sm:py-32 lg:py-40">
+        <div className={`container-x xl:pt-10 xl:pb-32 ${H.hero.animated !== false ? 'pt-14 pb-80 sm:pt-20 sm:pb-[26rem]' : 'py-24'}`}>
           <div className="fade-up max-w-3xl">
-            <p className="inline-flex items-center gap-2 rounded-full border border-gold-400/40 bg-white/5 px-3 py-1 text-xs font-medium text-gold-300 backdrop-blur">
-              <HardHat className="h-3.5 w-3.5" /> {tx(H.hero.badge)}
-            </p>
-            <h1 className="mt-6 font-heading text-4xl font-semibold leading-tight text-white sm:text-5xl lg:text-6xl">
-              {tx(H.hero.title)} <span className="text-gold-400">{tx(H.hero.highlight)}</span>
+            <p className="text-sm font-semibold text-gold-300 sm:text-base">{tx(H.hero.badge)}</p>
+            <h1 className="mt-4 font-heading text-[2.5rem] font-bold leading-[1.08] tracking-tight text-white sm:text-6xl xl:text-[3.7rem]">
+              {tx(H.hero.title)} <span className="mt-3 block text-2xl font-semibold leading-snug tracking-normal text-gold-300 sm:text-[2.1rem]">{tx(H.hero.highlight)}</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-base text-brand-100 sm:text-lg">
+            <p className="mt-5 max-w-xl text-pretty text-base leading-relaxed text-white/90 sm:text-lg">
               {tx(H.hero.text)}
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               {H.hero.primaryLabel && <Link to={H.hero.primaryLink || '/contact?type=quote'} className="btn btn-gold px-6 py-3.5 text-base"><Calculator className="h-5 w-5" /> {tx(H.hero.primaryLabel)}</Link>}
-              {H.hero.secondaryLabel && <Link to={H.hero.secondaryLink || '/properties'} className="btn border border-white/30 px-6 py-3.5 text-base text-white backdrop-blur hover:border-gold-400 hover:text-gold-400">{tx(H.hero.secondaryLabel)} <ArrowRight className="h-5 w-5" /></Link>}
+              {H.hero.secondaryLabel && <Link to={H.hero.secondaryLink || '/properties'} className="btn border border-white/60 bg-[#042419]/50 px-6 py-3.5 text-base text-white hover:border-gold-400 hover:text-gold-400">{tx(H.hero.secondaryLabel)} <ArrowRight className="h-5 w-5" /></Link>}
             </div>
+            {H.hero.animated !== false && (
+              <ol className="mt-10 grid max-w-md grid-cols-3 gap-3" aria-label="How a project moves forward">
+                {STAGES.map(([label, t], i) => (
+                  <li key={label} className={`hero-stage text-sm font-semibold transition-colors duration-500 ${i < stage ? 'is-done text-white/70' : i === stage ? 'is-now text-gold-300' : 'text-white/60'}`} style={{ '--t': t }}>
+                    <i /><span className="mt-2 block">{label}</span>
+                  </li>
+                ))}
+              </ol>
+            )}
           </div>
         </div>
       </section>
