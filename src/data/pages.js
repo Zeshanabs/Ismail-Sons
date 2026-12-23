@@ -9,7 +9,7 @@ export const PAGES = {
     sections: { intro: true, services: true, projects: true, properties: true, why: true, testimonials: true, locations: true, contact: true },
     hero: {
       animated: true, // animated construction-site background (off = use the photo)
-      badge: 'Construction · Real Estate · Property Marketing',
+      badge: 'Striving for Excellence',
       title: 'Building Your Vision.',
       highlight: 'Creating Real Estate Opportunities.',
       text: 'From the foundation of your dream home to buying, selling and marketing property — {name} delivers quality construction and trusted real estate services across Islamabad and Rawalpindi.',
